@@ -1,0 +1,112 @@
+{
+  "business": {
+    "name": "Sprint Auto Valencia",
+    "tagline": "Confianza y precisión para tu coche en Valencia.",
+    "description": "Sprint Auto Valencia es tu taller mecánico de confianza en el barrio de Campanar. Con una valoración perfecta de 5 estrellas, nuestro equipo de expertos se dedica a ofrecer un servicio integral para tu vehículo, garantizando la máxima calidad y tu total satisfacción.",
+    "phone": "+34 963 48 70 83",
+    "address": "C/ del Doctor Blay, 1, Campanar, 46015 València, Valencia, España",
+    "email": "contacto@sprintautovalencia.es",
+    "rating": 5,
+    "reviewCount": 44,
+    "hours": [
+      "Monday: 8:30 AM – 1:30 PM, 3:30 – 7:30 PM",
+      "Tuesday: 8:30 AM – 1:30 PM, 3:30 – 7:30 PM",
+      "Wednesday: 8:30 AM – 1:30 PM, 3:30 – 7:30 PM",
+      "Thursday: 8:30 AM – 1:30 PM, 3:30 – 7:30 PM",
+      "Friday: 8:30 AM – 1:30 PM",
+      "Saturday: Closed",
+      "Sunday: Closed"
+    ]
+  },
+  "theme": {
+    "primary": "#003366",
+    "secondary": "#1A1A1A",
+    "accent": "#FFC107",
+    "mode": "dark"
+  },
+  "hero": {
+    "headline": "Mecánica de precisión. Confianza 5 estrellas en Valencia.",
+    "subheadline": "Ofrecemos diagnósticos avanzados, reparaciones eficientes y un trato personalizado para que vuelvas a la carretera con total seguridad.",
+    "cta1": {
+      "text": "Pedir Cita Ahora",
+      "href": "#contact"
+    },
+    "cta2": {
+      "text": "Ver Nuestros Servicios",
+      "href": "#services"
+    },
+    "imageUrl": "https://places.googleapis.com/v1/places/ChIJUUCD3mNPYA0RM47c4WBQVmg/photos/Ab43m-snHzNh2oyxS6pvFDf59qMCWoDQp6RWUbTCpIEWBiCTaXWqz1J3V0_qX0LrOySdKNntsgeQnVbmoOuLkt3-TwfCVbOqJabES6WgDsk45hhasNBpzZ8wzxaR-ZLAmAox_NwWtB0f5SBL5yk17sEkNdeTOGuK_Wl3qGTR27HKGNECGU-UffJps0F-4EPl4RCMNAsMG9Zmco6ogb3JioLqgMEmeBs5v_XG0LEjtUiJaZW2nE5H6cYZIlKHt5Rd-mtVaM_aZ-uZdtvN4bRKr19eHBS_Ux0kHalpBkZ39x-CwiGV0f5znz9leBah6yzo-jTqjQazFcPwBJSj7z30jBj4U03QKPHG-Pp0dAYCbhQGx7xyDxZQElBhMWeU16DAcp6Rs4Wl4gfxQYCgkHu6T4spGHDwzorNBKBozHgtn19PESMJ2w/media?maxWidthPx=1200&key=AIzaSyAVvBWUrtTMnut45RFBuVKNz61wSg1Ebd8"
+  },
+  "services": [
+    {
+      "icon": "🔧",
+      "title": "Mecánica General y Mantenimiento",
+      "description": "Realizamos revisiones completas, cambios de aceite y filtros, y cualquier reparación que tu motor necesite para funcionar como el primer día."
+    },
+    {
+      "icon": "⚙️",
+      "title": "Diagnóstico Electrónico Avanzado",
+      "description": "Utilizamos la última tecnología para detectar con precisión cualquier avería electrónica, asegurando una solución rápida y eficaz."
+    },
+    {
+      "icon": "💨",
+      "title": "Climatización y Aire Acondicionado",
+      "description": "Revisamos, reparamos y recargamos el sistema de climatización de tu coche para garantizar tu confort en cualquier estación del año."
+    },
+    {
+      "icon": "🚗",
+      "title": "Revisión Pre-ITV",
+      "description": "Preparamos tu vehículo para superar la Inspección Técnica de Vehículos sin sorpresas, revisando todos los puntos clave de seguridad."
+    }
+  ],
+  "about": {
+    "title": "Pasión por la Mecánica, Compromiso Contigo",
+    "text": "En Sprint Auto Valencia, llevamos años dedicados a lo que más nos apasiona: cuidar de tu vehículo. Somos un taller local situado en el corazón de Campanar, fundado sobre los principios de honestidad, transparencia y un trabajo bien hecho. Creemos que cada cliente merece una atención personalizada y soluciones a medida.\n\nNuestro equipo está formado por mecánicos altamente cualificados que combinan la experiencia tradicional con la tecnología de diagnóstico más moderna. Este compromiso con la excelencia se refleja en nuestra valoración de 5 estrellas en Google, un orgullo que nos impulsa a seguir mejorando cada día. Para nosotros, no se trata solo de reparar coches, sino de construir relaciones de confianza duraderas.",
+    "imageUrl": "https://places.googleapis.com/v1/places/ChIJUUCD3mNPYA0RM47c4WBQVmg/photos/Ab43m-vlvAefbNWc9IZ9izw5sx4j1x52I0J5mX7BxNYdrxmygQzOqcbUO1o8-MrQ96AhDjcA3OBBl40JOiwVf32_zdYQculCPFbflyto66fN4Zk1C3tbJ7evv9WBZfH-ETEZAUinFV4Y3-t-rNG2q7TxODPa7HT8JhBzXYhY_tG0ulGET7t25GlPOCajjnxanO-KwxGgitI84RRLEErMRIPDm4pnDEOU5f6RWn2MVFgrun3cZ1sMWzwXcunPB5agR9fv2826WM4cacFsOjf3vpC__4fDV3lI3nayZfAH4cWyF8_UqtrScCsc_pS_CfNIwjpSloH_ltFNF7df8ZOUKycDk3q1GC7A1x-v3G0WAROlt2ewRf9CA40W7lmJOvkKfM5xaxbK23AjA8EgM9JPNtQlnYSqfjxAaH4m9p77v3IHFSU/media?maxWidthPx=1200&key=AIzaSyAVvBWUrtTMnut45RFBuVKNz61wSg1Ebd8"
+  },
+  "gallery": [
+    {
+      "url": "https://places.googleapis.com/v1/places/ChIJUUCD3mNPYA0RM47c4WBQVmg/photos/Ab43m-tcxDTlkGXNMEfq-4E7idUFY4mNIdZNInG2PJ5bFm3OGhUFTkj2hukbpKEan8Fkxll4ylvvZvUUizpN958rDnlA4pNb2cvsAEMHLoNlQQJ9p1vAkSRe7BGUjylNg81xHNJEm0_zwj0VteyOmhZcNtRvLeIX2o-N3bKpxBGEdZ3LnjMblfZUQELQb1ptKBTYsRN1IZ21kNiw-gEXGpEI7tEUw3o6eDF-ldAkKH7AbYh4iV79XkOJHIRRPd3cjXGiUe4GTUbe7KUiNqN8Q5c5zuJ8L9gG723INpm4nB5MEUf2AoAZikTVZZQTLlzV6ewztRzg3P-gz6If5b4ljTToDgFwQef1Y93IuMSJQgY0vLpx3FUkIRUHtcuoIr-eDx0-8pZBvCXW-wua2INCvcRCeJ2wor3mElQWAnP0pX33I2ubSRezfT1w1RqkIS7S0Q/media?maxWidthPx=1200&key=AIzaSyAVvBWUrtTMnut45RFBuVKNz61wSg1Ebd8",
+      "alt": "Mecánico profesional de Sprint Auto Valencia realizando una inspección."
+    },
+    {
+      "url": "https://places.googleapis.com/v1/places/ChIJUUCD3mNPYA0RM47c4WBQVmg/photos/Ab43m-vCb_J4eJZaAyfyD8BIXY7kldUYphHn59h8msZzPhkMlhBuWajfZH42Ry514aBcxj9D2wp1tF89c4IzNlyBEm7dSlJmSd3DqXkCfi90prkbNDQg9TEafOhtGAWG3lNdYlFIYOBTDm0fLNRK4KEKeoueS2W_gkha_19pMuLSj1kxqiCuIV0aEr98aFjiLys0yWCCq1RRfW39qFGpeeCV7c9cH1uOo-G_xSstBAt-Ze6X8EW1bOivDG9VGCBDymkVTpfYIjjk98Y_3KvOABBj8dcPcMsJmmzroMTQ9hQpPw2kHI1VDjFWj5RAz4cvdhul7y5af800SJElCSOHk9htA99ofwS_MQ6VONx8sSarRUexwzqbOaYqqLNQBeGHfH42bTYCisPA2zZAhAP91kBoVkbeDamwq7wYTCZTFGcIY7GHfMRd/media?maxWidthPx=1200&key=AIzaSyAVvBWUrtTMnut45RFBuVKNz61wSg1Ebd8",
+      "alt": "Interior del taller mecánico Sprint Auto Valencia, limpio y ordenado."
+    },
+    {
+      "url": "https://images.unsplash.com/photo-1619642751034-765dfdf7c58e?w=1200&q=80",
+      "alt": "Detalle del motor de un coche siendo reparado."
+    },
+    {
+      "url": "https://images.unsplash.com/photo-1486262715619-67b85e0b08d3?w=1200&q=80",
+      "alt": "Herramientas de mecánica profesional sobre una mesa de trabajo."
+    }
+  ],
+  "testimonials": [
+    {
+      "name": "Javier García",
+      "stars": 5,
+      "text": "Servicio impecable y súper honestos. Tenía un ruido extraño y lo solucionaron en el día. Totalmente recomendables."
+    },
+    {
+      "name": "Marta López",
+      "stars": 5,
+      "text": "Profesionalidad y un trato excelente. Te explican todo con paciencia y los precios son justos. Mi taller de confianza en Campanar."
+    },
+    {
+      "name": "Carlos Ruiz",
+      "stars": 5,
+      "text": "Llevé el coche para la revisión pre-ITV y la pasó sin ningún problema. Un trabajo rápido y muy eficiente."
+    }
+  ],
+  "contact": {
+    "title": "Tu Coche Merece el Mejor Cuidado. ¡Contacta Hoy!",
+    "subtitle": "Pide tu cita por teléfono, WhatsApp o visítanos en Campanar. Estaremos encantados de ayudarte.",
+    "whatsappNumber": "+34 963 48 70 83",
+    "showMap": true,
+    "mapQuery": "Sprint Auto Valencia C/ del Doctor Blay, 1, Campanar, 46015 València, Valencia, España"
+  },
+  "footer": {
+    "copyright": "© 2026 Sprint Auto Valencia"
+  }
+}
